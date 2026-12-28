@@ -1,0 +1,14 @@
+﻿node_modules/
+web/node_modules/
+**/node_modules/
+vendor/
+backend/vendor/
+.next/
+web/.next/
+tsconfig.tsbuildinfo
+web/tsconfig.tsbuildinfo
+.env
+.env.*
+*.log
+*.sqlite
+*.mp4
